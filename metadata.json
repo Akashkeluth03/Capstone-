@@ -1,0 +1,6 @@
+{
+  "name": "Meera's Bakery Planner",
+  "description": "Evening WhatsApp order parser, deterministic pricing, capacity planner, and reply drafter for a solo home baker in Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

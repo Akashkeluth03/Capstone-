@@ -1,0 +1,13 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{baker_planner.py,messages.txt,orders.json,outputs/**}"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/parse-ai", "destination": "/api/parse-ai" },
+    { "source": "/api/(.*)", "destination": "/api/index" }
+  ]
+}

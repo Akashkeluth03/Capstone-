@@ -1,0 +1,12 @@
+Customer,Status,Item Subtotal,Discount,Delivery Fee,Total,Paid,Payment Note,Due
+Imran,Needs info,0,0,0,0,0,,0
+Anjali,Confirmed,900,90,80,890,500,Paid,390
+Farhan,Confirmed,2460,246,0,2214,0,,2214
+Neha,Confirmed (Verify 24h time),800,0,80,880,0,,880
+Kavya,Confirmed,820,82,0,738,0,,738
+Rohan,Confirmed (Verify 24h time),1200,0,80,1280,0,,1280
+Priya,Rejected,0,0,0,0,0,,0
+Vikram,Cancelled,0,0,0,0,0,,0
+Sneha,Needs info,0,0,0,0,0,,0
+Rohit,Payment Inferred (No Order),0,0,0,0,0,Inferred (confirm),0
+TOTALS,,,,,6002,500,,5502

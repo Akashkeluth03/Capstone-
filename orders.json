@@ -1,0 +1,367 @@
+{
+  "reference_date": "2026-12-16",
+  "reference_datetime": "2026-12-16 18:30",
+  "source_file": "messages.txt",
+  "records": [
+    {
+      "message_id": "msg_001",
+      "timestamp": "2026-12-16 17:15",
+      "customer": "Anjali",
+      "message_type": "order",
+      "payment_amount": 0,
+      "items": [
+        {
+          "product": "chocolate_truffle_cake",
+          "label": "Chocolate Truffle Cake",
+          "quantity": 1.0,
+          "unit": "kg",
+          "eggless": "y"
+        }
+      ],
+      "quantity": "1.0 kg Chocolate Truffle Cake",
+      "eggless": "y",
+      "date": "2026-12-17",
+      "time_of_day": "19:00",
+      "pickup_delivery": "delivery",
+      "area": "Indiranagar",
+      "status": "PENDING_RULES",
+      "notes": "Hi Meera! Need 1 kg chocolate truffle cake (eggless) for tomorrow 7pm, delivery to Indiranagar."
+    },
+    {
+      "message_id": "msg_002",
+      "timestamp": "2026-12-16 17:20",
+      "customer": "Farhan",
+      "message_type": "order",
+      "payment_amount": 0,
+      "items": [
+        {
+          "product": "red_velvet_cake",
+          "label": "Red Velvet Cake",
+          "quantity": 1.5,
+          "unit": "kg",
+          "eggless": "n"
+        }
+      ],
+      "quantity": "1.5 kg Red Velvet Cake",
+      "eggless": "n",
+      "date": "2026-12-18",
+      "time_of_day": "18:00",
+      "pickup_delivery": "pickup",
+      "area": null,
+      "status": "PENDING_RULES",
+      "notes": "Hey Meera, 1.5 kg red velvet cake for Fri 18 Dec 6pm, pickup."
+    },
+    {
+      "message_id": "msg_003",
+      "timestamp": "2026-12-16 17:25",
+      "customer": "Farhan",
+      "message_type": "correction",
+      "payment_amount": 0,
+      "items": [
+        {
+          "product": "red_velvet_cake",
+          "label": "Red Velvet Cake",
+          "quantity": 2.0,
+          "unit": "kg",
+          "eggless": "y"
+        },
+        {
+          "product": "brownie",
+          "label": "Brownie",
+          "quantity": 6,
+          "unit": "pcs",
+          "eggless": "n"
+        }
+      ],
+      "quantity": "2.0 kg Red Velvet Cake, 6 pcs Brownie",
+      "eggless": "y",
+      "date": "2026-12-18",
+      "time_of_day": "18:00",
+      "pickup_delivery": "delivery",
+      "area": "Koramangala",
+      "status": "PENDING_RULES",
+      "notes": "Sorry update - make that 2 kg red velvet cake (eggless) + 6 brownies for Fri 18 Dec 6pm, delivery to Koramangala."
+    },
+    {
+      "message_id": "msg_004",
+      "timestamp": "2026-12-16 17:30",
+      "customer": "Anjali",
+      "message_type": "order",
+      "payment_amount": 0,
+      "items": [
+        {
+          "product": "chocolate_truffle_cake",
+          "label": "Chocolate Truffle Cake",
+          "quantity": 1.0,
+          "unit": "kg",
+          "eggless": "y"
+        }
+      ],
+      "quantity": "1.0 kg Chocolate Truffle Cake",
+      "eggless": "y",
+      "date": "2026-12-17",
+      "time_of_day": "19:00",
+      "pickup_delivery": "delivery",
+      "area": "Indiranagar",
+      "status": "PENDING_RULES",
+      "notes": "Hi Meera! Need 1 kg chocolate truffle cake (eggless) for tomorrow 7pm, delivery to Indiranagar."
+    },
+    {
+      "message_id": "msg_005",
+      "timestamp": "2026-12-16 17:35",
+      "customer": "Kavya",
+      "message_type": "order",
+      "payment_amount": 0,
+      "items": [
+        {
+          "product": "cupcake",
+          "label": "Cupcake",
+          "quantity": 10,
+          "unit": "pcs",
+          "eggless": "n"
+        },
+        {
+          "product": "cookie_jar",
+          "label": "Cookie Jar",
+          "quantity": 1,
+          "unit": "jar",
+          "eggless": "n"
+        }
+      ],
+      "quantity": "10 pcs Cupcake, 1 jar Cookie Jar",
+      "eggless": "n",
+      "date": "2026-12-17",
+      "time_of_day": "18:00",
+      "pickup_delivery": "pickup",
+      "area": null,
+      "status": "PENDING_RULES",
+      "notes": "Hi, 10 cupcakes and 1 cookie jar for Thu 17 Dec, pickup at 6pm."
+    },
+    {
+      "message_id": "msg_006",
+      "timestamp": "2026-12-16 17:40",
+      "customer": "Anjali",
+      "message_type": "payment",
+      "payment_mode": "explicit",
+      "payment_amount": 500,
+      "items": [],
+      "quantity": null,
+      "eggless": "n",
+      "date": null,
+      "time_of_day": null,
+      "pickup_delivery": null,
+      "area": null,
+      "status": "PAYMENT",
+      "notes": "Paid 500 advance via UPI!"
+    },
+    {
+      "message_id": "msg_007",
+      "timestamp": "2026-12-16 17:45",
+      "customer": "Rohan",
+      "message_type": "order",
+      "payment_amount": 0,
+      "items": [
+        {
+          "product": "chocolate_truffle_cake",
+          "label": "Chocolate Truffle Cake",
+          "quantity": 1.5,
+          "unit": "kg",
+          "eggless": "n"
+        }
+      ],
+      "quantity": "1.5 kg Chocolate Truffle Cake",
+      "eggless": "n",
+      "date": "2026-12-19",
+      "time_of_day": null,
+      "pickup_delivery": "delivery",
+      "area": "HSR Layout",
+      "status": "PENDING_RULES",
+      "notes": "Hi Meera, please book 1.5 kg chocolate truffle cake for Sat 19 Dec, delivery to HSR Layout."
+    },
+    {
+      "message_id": "msg_008",
+      "timestamp": "2026-12-16 17:50",
+      "customer": "Priya",
+      "message_type": "order",
+      "payment_amount": 0,
+      "items": [
+        {
+          "product": "red_velvet_cake",
+          "label": "Red Velvet Cake",
+          "quantity": 1.0,
+          "unit": "kg",
+          "eggless": "n"
+        }
+      ],
+      "quantity": "1.0 kg Red Velvet Cake",
+      "eggless": "n",
+      "date": "2026-12-16",
+      "time_of_day": "evening",
+      "pickup_delivery": "delivery",
+      "area": "Jayanagar",
+      "status": "PENDING_RULES",
+      "notes": "Hey can I get 1 kg red velvet cake for today 16 Dec evening? Delivery to Jayanagar."
+    },
+    {
+      "message_id": "msg_009",
+      "timestamp": "2026-12-16 17:55",
+      "customer": "Vikram",
+      "message_type": "order",
+      "payment_amount": 0,
+      "items": [
+        {
+          "product": "chocolate_truffle_cake",
+          "label": "Chocolate Truffle Cake",
+          "quantity": 1.0,
+          "unit": "kg",
+          "eggless": "n"
+        },
+        {
+          "product": "cupcake",
+          "label": "Cupcake",
+          "quantity": 12,
+          "unit": "pcs",
+          "eggless": "n"
+        }
+      ],
+      "quantity": "1.0 kg Chocolate Truffle Cake, 12 pcs Cupcake",
+      "eggless": "n",
+      "date": "2026-12-18",
+      "time_of_day": "17:00",
+      "pickup_delivery": "pickup",
+      "area": null,
+      "status": "PENDING_RULES",
+      "notes": "Hi Meera, 1 kg chocolate truffle cake + 12 cupcakes for Fri 18 Dec 5pm, pickup."
+    },
+    {
+      "message_id": "msg_010",
+      "timestamp": "2026-12-16 18:00",
+      "customer": "Vikram",
+      "message_type": "cancellation",
+      "payment_amount": 0,
+      "items": [],
+      "quantity": null,
+      "eggless": "n",
+      "date": "2026-12-18",
+      "time_of_day": null,
+      "pickup_delivery": null,
+      "area": null,
+      "status": "CANCELLED",
+      "notes": "Sorry need to cancel my Fri order, travelling."
+    },
+    {
+      "message_id": "msg_011",
+      "timestamp": "2026-12-16 18:05",
+      "customer": "Sneha",
+      "message_type": "vague",
+      "payment_amount": 0,
+      "items": [],
+      "quantity": null,
+      "eggless": "n",
+      "date": "2026-12-19",
+      "time_of_day": "17:00",
+      "pickup_delivery": null,
+      "area": null,
+      "status": "NEEDS_INFO",
+      "notes": "Vague order \u2014 no item details provided. Original: Hey Meera, same as last time for Saturday 5pm please!"
+    },
+    {
+      "message_id": "msg_012",
+      "timestamp": "2026-12-16 18:10",
+      "customer": "Arjun",
+      "message_type": "question",
+      "payment_amount": 0,
+      "items": [],
+      "quantity": null,
+      "eggless": "n",
+      "date": null,
+      "time_of_day": null,
+      "pickup_delivery": null,
+      "area": null,
+      "status": "QUESTION",
+      "notes": "Hi, do you do gluten free cakes or sugar-free brownies?"
+    },
+    {
+      "message_id": "msg_013",
+      "timestamp": "2026-12-16 18:15",
+      "customer": "Neha",
+      "message_type": "order",
+      "payment_amount": 0,
+      "items": [
+        {
+          "product": "chocolate_truffle_cake",
+          "label": "Chocolate Truffle Cake",
+          "quantity": 2.5,
+          "unit": "kg",
+          "eggless": "y"
+        }
+      ],
+      "quantity": "2.5 kg Chocolate Truffle Cake",
+      "eggless": "y",
+      "date": "2026-12-18",
+      "time_of_day": "19:00",
+      "pickup_delivery": "delivery",
+      "area": "Whitefield",
+      "status": "PENDING_RULES",
+      "notes": "Hi! 2.5 kg chocolate truffle cake (eggless) for Fri 18 Dec 7pm, delivery to Whitefield."
+    },
+    {
+      "message_id": "msg_014",
+      "timestamp": "2026-12-16 17:00",
+      "customer": "Imran",
+      "message_type": "correction",
+      "override_cake_kg": 2.0,
+      "payment_amount": 0,
+      "items": [],
+      "quantity": "2 kg (update)",
+      "eggless": "n",
+      "date": null,
+      "time_of_day": null,
+      "pickup_delivery": null,
+      "area": null,
+      "status": "PENDING_RULES",
+      "notes": "Can you make it 2 kg instead?"
+    },
+    {
+      "message_id": "msg_015",
+      "timestamp": "2026-12-16 17:20",
+      "customer": "Neha",
+      "message_type": "order",
+      "payment_amount": 0,
+      "items": [
+        {
+          "product": "chocolate_truffle_cake",
+          "label": "Chocolate Truffle Cake",
+          "quantity": 1.0,
+          "unit": "kg",
+          "eggless": "n"
+        }
+      ],
+      "quantity": "1.0 kg Chocolate Truffle Cake",
+      "eggless": "n",
+      "date": "2026-12-17",
+      "time_of_day": null,
+      "pickup_delivery": "delivery",
+      "area": "JP Nagar",
+      "status": "PENDING_RULES",
+      "notes": "1 kg choco truffle tomorrow pls, delivery JP Nagar"
+    },
+    {
+      "message_id": "msg_016",
+      "timestamp": "2026-12-16 17:45",
+      "customer": "Rohit",
+      "message_type": "payment",
+      "payment_mode": "full_inferred",
+      "payment_amount": 0,
+      "items": [],
+      "quantity": null,
+      "eggless": "n",
+      "date": null,
+      "time_of_day": null,
+      "pickup_delivery": null,
+      "area": null,
+      "status": "PAYMENT",
+      "notes": "Paid full amount"
+    }
+  ]
+}

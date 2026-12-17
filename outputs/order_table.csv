@@ -1,0 +1,11 @@
+Customer,Items,Date,Pickup/Delivery,Status,Notes
+Imran,—,—,—,Needs info,"Correction (2 kg) received without an earlier order — confirm flavor, date & mode"
+Anjali,1 kg Chocolate Truffle Cake (Eggless),2026-12-17 19:00,Delivery (Indiranagar),Confirmed,Duplicate message ignored (msg_004 at 2026-12-16 17:30)
+Farhan,"2 kg Red Velvet Cake (Eggless), 6x Brownie",2026-12-18 18:00,Delivery (Koramangala),Confirmed,Updated/corrected earlier message (msg_002 -> msg_003)
+Neha,1 kg Chocolate Truffle Cake,2026-12-17,Delivery (JP Nagar),Confirmed (Verify 24h time),FLAG: No pickup/delivery time given — confirm 24-hour notice rule
+Kavya,"10x Cupcake, 1x Cookie Jar",2026-12-17 18:00,Pickup,Confirmed,"Hi, 10 cupcakes and 1 cookie jar for Thu 17 Dec, pickup at 6pm."
+Rohan,1.5 kg Chocolate Truffle Cake,2026-12-19,Delivery (HSR Layout),Confirmed (Verify 24h time),FLAG: No pickup/delivery time given — confirm 24-hour notice rule
+Priya,1 kg Red Velvet Cake,2026-12-16 evening,Delivery (Jayanagar),Rejected,Rejected: Same-day request violates 24-hour notice rule
+Vikram,"1 kg Chocolate Truffle Cake, 12x Cupcake",2026-12-18 17:00,Pickup,Cancelled,Cancelled via msg_010 (2026-12-16 18:00)
+Sneha,—,2026-12-19 17:00,—,Needs info,Vague request — missing item/quantity details
+Neha,2.5 kg Chocolate Truffle Cake (Eggless),2026-12-18 19:00,Delivery (Whitefield),"On hold, capacity conflict","On hold, capacity conflict: 2 kg already booked on 2026-12-18; +2.5 kg exceeds 4 kg limit"

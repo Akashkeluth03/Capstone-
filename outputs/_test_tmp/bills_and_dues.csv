@@ -1,0 +1,6 @@
+Customer,Status,Item Subtotal,Discount,Delivery Fee,Total,Paid,Payment Note,Due
+Imran,"On hold, capacity conflict",0,0,0,0,0,,0
+Anjali,Confirmed,1800,180,0,1620,1000,Paid,620
+Rohit,Confirmed,950,0,80,1030,1030,Inferred (confirm),0
+Neha,Confirmed (Verify 24h time),800,0,80,880,0,,880
+TOTALS,,,,,3530,2030,,1500

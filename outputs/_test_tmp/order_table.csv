@@ -1,0 +1,5 @@
+Customer,Items,Date,Pickup/Delivery,Status,Notes
+Imran,2 kg Red Velvet Cake,2026-12-17 18:00,Pickup,"On hold, capacity conflict","Quantity updated to 2 kg via s5 (2026-12-16 17:00) | On hold, capacity conflict: 3 kg already booked on 2026-12-17; +2 kg exceeds 4 kg limit"
+Anjali,2 kg Chocolate Truffle Cake (Eggless),2026-12-17 19:00,Pickup,Confirmed,2 kg chocolate truffle cake (eggless) tomorrow 7pm pickup
+Rohit,1 kg Red Velvet Cake,2026-12-17 18:00,Delivery (Indiranagar),Confirmed,Payment inferred (full amount Rs 1030) — Meera to confirm receipt
+Neha,1 kg Chocolate Truffle Cake,2026-12-17,Delivery (JP Nagar),Confirmed (Verify 24h time),FLAG: No pickup/delivery time given — confirm 24-hour notice rule
